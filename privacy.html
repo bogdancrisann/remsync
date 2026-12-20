@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ro"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RemSync – Confidențialitate</title>
+<style>body{font:16px/1.6 -apple-system,system-ui,sans-serif;max-width:680px;margin:40px auto;padding:0 16px;color:#222;background:#fff}h1{font-size:28px}h2{font-size:19px;margin-top:28px}a{color:#0a5bd3}@media(prefers-color-scheme:dark){body{color:#eee;background:#111}a{color:#6aa8ff}}</style>
+</head><body>
+<h1>Politica de confidențialitate RemSync</h1>
+<p>Ultima actualizare: 20 decembrie 2026</p>
+
+<h2>Ce face aplicația</h2>
+<p>RemSync este un utilitar personal pentru macOS care copiază titlul, notițele, data și starea (finalizat sau nu) a task-urilor între Apple Reminders și Google Tasks, în ambele direcții. Rulează doar pe Mac-ul proprietarului.</p>
+
+<h2>Ce date accesează</h2>
+<ul>
+<li><strong>Google Tasks</strong> (permisiunea <code>https://www.googleapis.com/auth/tasks</code>): citește și scrie listele și task-urile din contul Google al utilizatorului, doar pentru listele alese pentru sincronizare.</li>
+<li><strong>Apple Reminders</strong>: citește și scrie reminder-ele din listele alese, prin permisiunea macOS acordată de utilizator.</li>
+</ul>
+
+<h2>Unde ajung datele</h2>
+<p>Datele circulă doar între Mac-ul utilizatorului, iCloud (Apple Reminders) și contul Google al utilizatorului (Google Tasks). RemSync nu are server, nu trimite date către terți, nu folosește statistici, reclame sau inteligență artificială și nu vinde și nu partajează date.</p>
+
+<h2>Ce se păstrează local</h2>
+<p>Pe Mac rămân doar: un fișier cu legăturile dintre identificatorii task-urilor din Apple și Google și ultima stare sincronizată, plus autorizarea Google (refresh token), într-un fișier care poate fi citit doar de utilizatorul Mac-ului. Jurnalul conține doar identificatori, nu conținutul task-urilor.</p>
+
+<h2>Utilizare limitată</h2>
+<p>Folosirea și transferul informațiilor primite de la API-urile Google respectă <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, inclusiv cerințele de utilizare limitată (Limited Use).</p>
+
+<h2>Retragerea accesului și ștergerea datelor</h2>
+<p>Accesul la Google se poate retrage oricând din <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>. Ștergerea folderului <code>~/Library/Application Support/RemSync</code> elimină toate datele locale ale aplicației.</p>
+
+<h2>Contact</h2>
+<p>Prin <a href="https://github.com/bogdancrisann/remsync/issues">pagina proiectului pe GitHub</a>.</p>
+
+<hr>
+<h2 lang="en">English summary</h2>
+<p lang="en">RemSync is a personal macOS utility that syncs task title, notes, due date and completion status between Apple Reminders and Google Tasks. It uses only the Google Tasks scope (<code>auth/tasks</code>), runs locally with no server, and sends no data to any third party. Only task IDs, the last synced state and the Google refresh token are stored on the user's Mac, in a file readable only by that user. Use of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements. Access can be revoked at any time at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</p>
+</body></html>
